@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url(https://i.pinimg.com/736x/88/16/03/881603ad744ce522acf4ecefc8abe7db.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #3a2e2e;
+        }
+        header {
+            background-color: rgba(163, 126, 132, 0.9);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            background-color: rgba(131,104,113,0.9);
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background-color: #CDADAB;
+            color: #2b1f22;
+        }
+        main {
+            background-color: rgba(255,255,255,0.9 );
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        section {
+            background-color: rgba(205,173,171,0.9);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        img, video, audio {
+            display: block;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        video, audio {
+            display: block;
+            margin: 20px auto;
+        }
+        .image-row {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .image-row {
+            border-radius: 10px;
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #5a3e45;
+            font-size: 28px;
+        }
+        footer {
+            background-color: rgba(145,127,136,0.9);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Media Gallery</h1>
+        <p>Wellcome to my Media collection</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Featured Media</h2>
+            <div class="image-row">
+            <img src="https://i.pinimg.com/736x/75/42/da/7542dae0166e8c824c20329a38ebee88.jpg" alt="cloud landscape" width="450" height="300">
+            <img src="https://i.pinimg.com/1200x/a8/50/c1/a850c121df69ae543b82ebbd5b5c5e5a.jpg" alt="sky view" width="450" height="300">
+</div>
+            <video controls autoplay width="600" >
+                <source src="cloud.mp4" type="video/mp4">
+            </video>
+
+            <audio controls>
+                <source src="Beethoven s Silence.m4a" type="audio/mpeg">
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 Media Gallery | Pastel Cloud Them</p>
+    </footer>
+    
+ 
+</body>
+</html>
